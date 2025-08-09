@@ -1,0 +1,67 @@
+/* ini CSS tema ungu */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4f0f8;
+}
+
+.matrix-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.matrix-cell {
+  width: 50px;
+  padding: 6px;
+  text-align: center;
+  margin: 2px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+#calculate {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #8e44ad;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#calculate:hover {
+  background-color: #732d91;
+}
+
+#operation {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #bbb;
+}
+
+#result {
+  margin-top: 20px;
+}
+
+#result table {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+#result td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #5e3370;
+}
